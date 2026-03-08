@@ -1,0 +1,17 @@
+{
+  "name": "fashion-store",
+  "version": "1.0.0",
+  "description": "MINIMAL Fashion Store — Full Stack",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:client\" \"npm run dev:admin\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "dev:admin": "cd admin && npm run dev",
+    "install:all": "cd backend && npm install && cd ../client && npm install && cd ../admin && npm install",
+    "build:all": "cd client && npm run build && cd ../admin && npm run build && cd ../backend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

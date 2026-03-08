@@ -1,0 +1,42 @@
+import { Router } from 'express';
+import authRoutes from './auth.routes';
+import productRoutes from './product.routes';
+import cartRoutes from './cart.routes';
+import orderRoutes from './order.routes';
+import wishlistRoutes from './wishlist.routes';
+import voucherRoutes from './voucher.routes';
+import reviewRoutes from './review.routes';
+import adminDashboardRoutes from './admin/dashboard.routes';
+import adminStaffRoutes from './admin/staff.routes';
+import adminProductRoutes from './admin/product.routes';
+import adminOrderRoutes from './admin/order.routes';
+import adminVoucherRoutes from './admin/voucher.routes';
+import adminBannerRoutes from './admin/banner.routes';
+import adminCollectionRoutes from './admin/collection.routes';
+import adminReportRoutes from './admin/report.routes';
+import adminCustomerRoutes from './admin/customer.routes';
+import adminReviewRoutes from './admin/review.routes';
+import adminRmaRoutes from './admin/rma.routes';
+
+const router = Router();
+
+router.use('/auth', authRoutes);
+router.use('/products', productRoutes);
+router.use('/cart', cartRoutes);
+router.use('/orders', orderRoutes);
+router.use('/wishlist', wishlistRoutes);
+router.use('/vouchers', voucherRoutes);
+router.use('/reviews', reviewRoutes);
+router.use('/admin/dashboard', adminDashboardRoutes);
+router.use('/admin/staff', adminStaffRoutes);
+router.use('/admin/products', adminProductRoutes);
+router.use('/admin/orders', adminOrderRoutes);
+router.use('/admin/vouchers', adminVoucherRoutes);
+router.use('/admin/banners', adminBannerRoutes);
+router.use('/admin/collections', adminCollectionRoutes);
+router.use('/admin/reports', adminReportRoutes);
+router.use('/admin/customers', adminCustomerRoutes);
+router.use('/admin/reviews', adminReviewRoutes);
+router.use('/admin/rmas', adminRmaRoutes);
+
+export default router;

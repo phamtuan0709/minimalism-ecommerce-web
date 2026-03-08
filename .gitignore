@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js
+**/.next/
+**/out/
+**/dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+
+# Build outputs
+**/build/
+backend/dist/
+
+# Logs
+*.log
+**/logs/
+tunnel/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Prisma generated (regenerate with prisma generate)
+**/generated/
+
+# Tunnel
+tunnel/active-urls.txt
